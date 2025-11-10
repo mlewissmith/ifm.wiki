@@ -14,7 +14,7 @@ git config --local user.email EMAIL@ADDRESS
 ### build
 ```
 autoreconf -iv
-./configure
+./configure CFLAGS='-fcommon'
 make
 make install
 ```
