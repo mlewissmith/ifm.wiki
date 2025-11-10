@@ -18,3 +18,6 @@ autoreconf -iv
 make
 make install
 ```
+
+## USER DOCUMENTATION
+http://ifm.readthedocs.org/
