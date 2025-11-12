@@ -14,7 +14,10 @@ git config --local user.email EMAIL@ADDRESS
 ### build
 ```
 autoreconf -iv
+# ifm-5.4
 ./configure CFLAGS='-fcommon'
+# ifm-5.5
+./configure
 make
 make install
 ```
